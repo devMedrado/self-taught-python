@@ -1,0 +1,5 @@
+print("Bem vindo ao gerador de histórias!")
+Objeto = input("Digite o nome de um objeto aleatório: ")
+Verbo = input("Digite um verbo no passado: ")
+Lugar = input("Digite um lugar: ")
+print(f"O {Objeto} {Verbo} até o {Lugar} e explodiu em 140 caracteres!".upper())
